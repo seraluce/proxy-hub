@@ -1,5 +1,5 @@
 # V2Ray 直连规则
-# 生成时间: 2026-12-02 01:04:28 UTC
+# 生成时间: 2026-12-03 06:07:43 UTC
 # 格式: domain:'.domain.com' (匹配所有子域名)
 domain:'.a-b.cc'
 domain:'.a-du.net'
@@ -27393,6 +27393,7 @@ domain:'.gdokpackaging.com'
 domain:'.gdolai.com'
 domain:'.gdou.com'
 domain:'.gdpace.com'
+domain:'.gdpass.com'
 domain:'.gdpcdz.com'
 domain:'.gdpdd.com'
 domain:'.gdpengquan.com'
@@ -32447,6 +32448,7 @@ domain:'.gzmould.com'
 domain:'.gzmpc.com'
 domain:'.gzmri.com'
 domain:'.gzmstech.com'
+domain:'.gzmtr.cc'
 domain:'.gzmtr.com'
 domain:'.gzmtrticket.com'
 domain:'.gzmylike.com'
@@ -49999,5 +50001,3 @@ domain:'.lc-cn-n1-ayaqc.com'
 domain:'.lc-cn-n1-npxfk.com'
 domain:'.lc-cn-n1-shared.com'
 domain:'.lc-cn-n1-thovg.com'
-domain:'.lc-led.net'
-domain:'.lc-news.com'
