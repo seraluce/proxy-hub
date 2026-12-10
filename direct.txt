@@ -19153,6 +19153,7 @@ discuz.vip
 discuzfans.net
 discuzlab.com
 disenjn.com
+dishang.com
 dishen.com
 dishuge.com
 dishuizhijia.com
@@ -48881,6 +48882,7 @@ laizhoujob.com
 laizi.net
 lajoson.com
 lakala.com
+lakecn.com
 lalaba.com
 lalavision.com
 lalawaimai.com
@@ -77463,7 +77465,6 @@ tesoon.com
 test-cignacmb.com
 test-relay-service.djicdn.com
 test.codata.lenovo.com
-test.qi.lenovo.com
 testbird.com
 testcoo.com
 testeb.com

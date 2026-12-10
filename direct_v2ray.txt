@@ -1,5 +1,5 @@
 # V2Ray 直连规则
-# 生成时间: 2026-12-09 19:53:57 UTC
+# 生成时间: 2026-12-10 21:54:56 UTC
 # 格式: domain:'.domain.com' (匹配所有子域名)
 domain:'.a-b.cc'
 domain:'.a-du.net'
@@ -19156,6 +19156,7 @@ domain:'.discuz.vip'
 domain:'.discuzfans.net'
 domain:'.discuzlab.com'
 domain:'.disenjn.com'
+domain:'.dishang.com'
 domain:'.dishen.com'
 domain:'.dishuge.com'
 domain:'.dishuizhijia.com'
@@ -48884,6 +48885,7 @@ domain:'.laizhoujob.com'
 domain:'.laizi.net'
 domain:'.lajoson.com'
 domain:'.lakala.com'
+domain:'.lakecn.com'
 domain:'.lalaba.com'
 domain:'.lalavision.com'
 domain:'.lalawaimai.com'
@@ -49999,5 +50001,3 @@ domain:'.lexun.net'
 domain:'.lexuncaishui.com'
 domain:'.lexuntimes.com'
 domain:'.leya920.com'
-domain:'.leyaep.com'
-domain:'.leyan.com'
