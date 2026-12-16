@@ -1,4 +1,4 @@
-# 自动生成于 2026-12-16 01:51:40 UTC
+# 自动生成于 2026-12-16 16:38:55 UTC
 # 上游来源: v2fly/domain-list-community + 自定义规则
 # 类型: 直连规则（中国域名直连）
 payload:
@@ -26387,6 +26387,7 @@ payload:
   - "+.gaode.com"
   - "+.gaodilicai.com"
   - "+.gaodimed.com"
+  - "+.gaoding.art"
   - "+.gaoding.com"
   - "+.gaoduan.cc"
   - "+.gaoduguoji.com"
@@ -50001,5 +50002,4 @@ payload:
   - "+.lgpj.net"
   - "+.lgpm.com"
   - "+.lgrcbank.com"
-  - "+.lgshouyou.com"
-# 共 100429 条规则（仅导出前50000条）
+# 共 100432 条规则（仅导出前50000条）
