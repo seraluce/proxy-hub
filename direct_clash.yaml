@@ -1,4 +1,4 @@
-# 自动生成于 2026-12-19 11:26:39 UTC
+# 自动生成于 2026-12-20 11:34:20 UTC
 # 上游来源: v2fly/domain-list-community + 自定义规则
 # 类型: 直连规则（中国域名直连）
 payload:
@@ -6056,6 +6056,7 @@ payload:
   - "+.bingganqy.com"
   - "+.binggo.com"
   - "+.binghelengmei.com"
+  - "+.bingimg.xyz"
   - "+.bingjo.com"
   - "+.binglai.net"
   - "+.binglanggu.com"
@@ -18036,6 +18037,7 @@ payload:
   - "+.debaochina.com"
   - "+.deben.me"
   - "+.debian-cdn.org"
+  - "+.debug.group"
   - "+.debug.moe"
   - "+.debugdump.com"
   - "+.debugo.com"
@@ -24648,6 +24650,7 @@ payload:
   - "+.flash8.net"
   - "+.flash8f.com"
   - "+.flashcat.cloud"
+  - "+.flashduty.com"
   - "+.flashgame163.com"
   - "+.flashgene.com"
   - "+.flashkrypton.com"
@@ -36162,6 +36165,7 @@ payload:
   - "+.houqinbao.com"
   - "+.houqun.net"
   - "+.houquner.com"
+  - "+.hourenlx.com"
   - "+.hourui-arch.net"
   - "+.house086.com"
   - "+.house178.com"
@@ -49998,8 +50002,4 @@ payload:
   - "+.lianzhoupc.com"
   - "+.lianzhuli.com"
   - "+.lianzifang.com"
-  - "+.liaobagua.com"
-  - "+.liaocheng.cc"
-  - "+.liaochuo.com"
-  - "+.liaogu.com"
-# 共 100149 条规则（仅导出前50000条）
+# 共 100155 条规则（仅导出前50000条）
