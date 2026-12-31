@@ -16,7 +16,8 @@ const CONFIG = {
     PREFIX: '/gh/',
     JSDELIVR: 1,
     // KV 缓存 (大文件持久缓存)
-    ENABLE_KV_CACHE: true,
+    // 当前账户下旧 KV 命名空间已不存在，仅使用 Cache API 边缘缓存；如需 KV 缓存请创建新的命名空间并在 wrangler.toml 绑定 GH_CACHE
+    ENABLE_KV_CACHE: false,
     KV_CACHE_TTL: 86400,        // 24小时
     KV_MAX_SIZE: 20 * 1024 * 1024, // 20MB
     // Cache API 缓存 (边缘节点缓存, 最快)
